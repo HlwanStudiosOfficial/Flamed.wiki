@@ -1,0 +1,11 @@
+# 2026 Roadmap for Flamed
+
+Hi guys! We are happy to announce that Flamed now has a official 2026 roadmap! Yes, we know we have to bury it in the wiki page. Putting the roadmap in README would be to unprofessional. By the way, it took us 2 months to plan it so the second version is delayed by two months as the roadmap says. Sorry! Anyways lets look into the 2026 roadmap!
+
+<img src="https://github.com/user-attachments/assets/a720d8d4-6c84-4a00-bd63-a8d092471fbe" width="100%" style="max-width: 800px; display: block; margin: 0 auto;">
+
+Here, in the Roadmap, Nightly builds are going to be around March to June (2 months because of the delay but don't worry we will make it faster). There are going to be nine nightly versions (0.1.0 to 0.1.9). These builds are still buggy and sometimes not functioning. So, in between June and August, Beta builds are going to be released and there are also gonna be 9 beta versions (0.2.0 to 0.2.9). At this stage, beta .mcpacks are now functionable but they still have 5 to 10 bugs. But since there are two months of beta, we still have a lot of time to fix at that time. At that time, we aren't sure but we are gonna add feedback to report bugs and also giving your expriences. The least amount of bugs is Release Candidate. Being active around September to November. These builds only have the least amount of bugs and it's the polishing state. There are going to be around 54 versions (0.3.0 to 0.9.9). But since RC is going to be active for 3 months, we still have a lot of time to polish Flamed and add a lot of new ways to optimize. Finally, around Christmas, we will release Flamed 1.0.0 as our first stable release. This has no bugs and at that time, we are going to add a secret message welcoming the new Stable Flamed version. Somewhere in 2027, Flamed is going to be on Curseforge or MPCEDL. We have no time to put it on the Minecraft Marketplace as Flamed is open source and we want all budget Minecrafters on old phones, Chromebook or any phone that is a dummy. By the way, trust me, the Wiki page isn't going to be all about the Roadmaps. We are going to work on a wiki. Soon enough we might move all the touritals into the wiki or our website: hlwanstudiosofficial.github.io
+Meanwhile in the time, enjoy optimizing your devices.
+
+Owner of Flamed
+Hlwan
